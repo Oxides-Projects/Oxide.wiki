@@ -5,6 +5,6 @@
 [**1. Quickstart [User]**](https://github.com/mewzers/Nova-Chip8/wiki/1.-Quickstart-%5BUser%5D)
 
 
-**For Devs**
+### **For Devs**
 
 [**1. Quickstart [Dev]**](https://github.com/mewzers/Nova-Chip8/wiki/1.-Quickstart-%5BDev%5D)
