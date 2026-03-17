@@ -1,4 +1,5 @@
-### Welcome to the Nova-Chip8's wiki!
+### Welcome to the Nova wiki!
+Nova is a CHIP-8 emulator written in 100% Rust using egui/eframe, with multilingual support, a debug terminal, configurable controls, save states, and audio.
 
 ### **For Users**
 
